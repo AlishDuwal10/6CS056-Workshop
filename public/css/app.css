@@ -46,3 +46,5 @@ th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
 
 .error { color: #c5221f; font-size: 14px; margin: 4px 0 0; }
 .inline-form { display: inline; }
+.form-group input[type="password"] { width: 100%; max-width: 400px; padding: 6px; }
+.navbar form { display: inline; margin-left: 20px; }
