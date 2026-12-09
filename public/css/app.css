@@ -48,3 +48,8 @@ th, td { border: 1px solid #cccccc; padding: 8px; text-align: left; }
 .inline-form { display: inline; }
 .form-group input[type="password"] { width: 100%; max-width: 400px; padding: 6px; }
 .navbar form { display: inline; margin-left: 20px; }
+
+.form-group input[type="search"] { width: 100%; max-width: 400px; padding: 6px; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+#student-pagination { margin-top: 16px; }
+#student-pagination span { margin: 0 12px; }
