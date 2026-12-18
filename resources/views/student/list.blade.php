@@ -129,7 +129,7 @@
                                     <input type="hidden" name="_method" value="DELETE">
 
                                     <button type="submit"
-                                        class="cursor-pointer rounded-md bg-red-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-red-700">
+                                        class="cursor-pointer rounded-md border border-gray-300 bg-white px-3 py-1.5 text-sm font-medium text-gray-700 hover:bg-gray-50">
                                         Delete
                                     </button>
                                 </form>
